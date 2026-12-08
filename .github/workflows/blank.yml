@@ -21,6 +21,9 @@ jobs:
 
       - name: Run to check files are avalible
         run: |
-          test -f README.ms || {echo "README.ms file not exisr"}; exit 1;
-          test -f menu.json || {echo "menu.json file not exisr"}; exit 1;
+          test -f README.md || { echo "README.md is missing"; exit 1; }
+          test -f menu.json || { echo "menu.json file is missing"; exit 1; }
+
+      - name: Build message
+        run: echo "PROJECT build passed"
   
