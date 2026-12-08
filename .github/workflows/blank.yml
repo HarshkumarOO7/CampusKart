@@ -23,4 +23,4 @@ jobs:
         run: |
           test -f README.ms || {echo "README.ms file not exisr"}; exit 1;
           test -f menu.json || {echo "menu.json file not exisr"}; exit 1;
-    
+  
