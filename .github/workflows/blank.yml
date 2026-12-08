@@ -1,0 +1,26 @@
+# This is a basic workflow to help you get started with Actions
+
+name: CampusKart CI
+
+on:
+  push:
+    branches: [ "main" ]
+  pull_request:
+    branches: [ "main" ]
+
+  
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Run a one-line script
+        run: ls -la
+
+      - name: Run to check files are avalible
+        run: |
+          test -f README.ms || {echo "README.ms file not exisr"}; exit 1;
+          test -f menu.json || {echo "menu.json file not exisr"}; exit 1;
+    
