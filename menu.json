@@ -1,14 +1,22 @@
 [
     {
-        name:"item 1",
-        price : 200
+        "name":"item 1",
+        "price" : 299
     },
     {
-        name:"item 2",
-        price : 170
+        "name":"item 2",
+        "price" : 370
     },
     {
-        name:"item 3",
-        price : 300
+        "name":"item 3",
+        "price" : 300
+    },
+    {
+        "name":"Combo 1",
+        "price" : 700
+    },
+    {
+        "name":"Combo 2",
+        "price" : 899
     }
 ]
